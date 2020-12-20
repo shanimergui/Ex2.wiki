@@ -1,8 +1,11 @@
-## pokemon game:
+## The Pokemon game:
 
-This is a world of Pokemon and agents, where there are simple Pokemon and rare Pokemon.
-Agents want to catch as many Pokemon as possible and of course they prefer the rare ones among them. 
-Each agent earns points by capturing a Pokemon, if he captured a higher value Pokemon then his points also cost more. When the agents start the game they are slow but when they start catching Pokemon and their points go up it excites them and they become faster.
+In this game, there are pokemons and agents.
+The agents' task is to catch as many Pokemon as possible and they gain in speed each time. 
+
+1. The Pokemon world is big and there are many ways agents can go, so agents have to choose the shortest way to catch Pokemon.
+The game has a limited time and the agents want to reach the Pokemon and catch as many of them as possible, without missing a beat.
+After agents capture a Pokemon, another Pokemon is added to the world at a random location, so after each Pokemon capture the agents have to find the location of the new Pokemon and reach them.
 
 
 | Scenario  | Moves | Grade |
