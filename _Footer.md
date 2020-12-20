@@ -23,7 +23,7 @@ Option 2
 1. path Ex2
 2. java -jar Ex2.jar
 
-Here is a table of the different scenarios and moves that we obtained while the POKEMON game.
+#Here is a table of the different scenarios and moves that we obtained while playing the POKEMON game.
 
 | Scenario  | Moves | Grade |
 | ------------- | ------------- | ------------- |
