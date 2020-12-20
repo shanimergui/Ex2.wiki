@@ -37,29 +37,4 @@ Each agent earns points by capturing a Pokemon, if he captured a higher value Po
 
 
 
-| scenario | moves | grade |
-| 0 | 296 | 147 |
-| 1 | 296 | 147 |
-|2|296|147|
-|3|296|147|
-|4|296|147|
-|5|296|147|
-|6|296|147|
-|7|296|147|
-|8|296|147|
-|9|296|147|
-|10|296|147|
-|11|296|147|
-|12|296|147|
-|13|296|147|
-|14|296|147|
-|15|296|147|
-|16|296|147|
-|17|296|147|
-|18|296|147|
-|19|296|147|
-|21|296|147|
-|22|296|147|
-|23|296|147|
-
 ![alt text](https://github.com/shanimergui/Ex2/blob/master/data/image/pokemov.png)
