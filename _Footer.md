@@ -7,7 +7,7 @@ Each agent earns points by capturing a Pokemon, if he captured a higher value Po
 
 | Scenario  | Moves | Grade |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | 
+| 0  | 296  | 147  | 
 | Content Cell  | Content Cell  | Content Cell  |
 
 
