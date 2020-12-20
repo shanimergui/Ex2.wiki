@@ -1,3 +1,19 @@
+## pokemon game:
+
+This is a world of Pokemon and agents, where there are simple Pokemon and rare Pokemon.
+Agents want to catch as many Pokemon as possible and of course they prefer the rare ones among them. 
+Each agent earns points by capturing a Pokemon, if he captured a higher value Pokemon then his points also cost more. When the agents start the game they are slow but when they start catching Pokemon and their points go up it excites them and they become faster.
+
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
+
+
+
 | scenario | moves | grade |
 | 0 | 296 | 147 |
 | 1 | 296 | 147 |
