@@ -1,0 +1,1 @@
+![alt text](https://github.com/shanimergui/Ex2/blob/master/data/image/pokemov.png)
