@@ -1,7 +1,3 @@
-![alt text](https://github.com/shanimergui/Ex2/blob/master/data/image/pokemov.png)
-
-
-
 |scenario|moves|grade|
 |0|296|147|
 |1|296|147|
@@ -26,3 +22,5 @@
 |21|296|147|
 |22|296|147|
 |23|296|147|
+
+![alt text](https://github.com/shanimergui/Ex2/blob/master/data/image/pokemov.png)
