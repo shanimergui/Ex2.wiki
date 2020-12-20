@@ -2,8 +2,7 @@
 
 ![alt text](https://d3m9l0v76dty0.cloudfront.net/system/photos/1613878/large/82a7b6ad0ac59537e5877dedd01d5c2b.jpg)
 
-![alt text](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pngitem.com%2Fmiddle%2FJwmiib_pokemon-hd-png-download%2F&psig=AOvVaw35XgtOKlNLDicmcxnpsTwe&ust=1608580084429000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMiy1Pmp3e0CFQAAAAAdAAAAABAE)
-
+![](![alt text](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pngitem.com%2Fmiddle%2FJwmiib_pokemon-hd-png-download%2F&psig=AOvVaw35XgtOKlNLDicmcxnpsTwe&ust=1608580084429000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMiy1Pmp3e0CFQAAAAAdAAAAABAE))
 ## 1) Resume
 
 In this game, there are pokemons and agents.
