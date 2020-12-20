@@ -1,11 +1,17 @@
 ## The Pokemon game:
 
+![alt text](https://d3m9l0v76dty0.cloudfront.net/system/photos/1613878/large/82a7b6ad0ac59537e5877dedd01d5c2b.jpg)
+
+1) Resume
+
 In this game, there are pokemons and agents.
 The agents' task is to catch as many Pokemon as possible and they gain in speed each time they catch a pokemon. 
 
-1. The Pokemon world is big and there are many ways agents can go, so agents have to choose the shortest way to catch Pokemon.
-The game has a limited time and the agents want to reach the Pokemon and catch as many of them as possible, without missing a beat.
-After agents capture a Pokemon, another Pokemon is added to the world at a random location, so after each Pokemon capture the agents have to find the location of the new Pokemon and reach them.
+2) The Game Progress
+
+In order to catch Pokemons the agents need to take the shortest path, the time is limited.
+Each time that a pokemon is catched, another one is generated in a new location.
+
 
 
 | Scenario  | Moves | Grade |
@@ -35,9 +41,3 @@ After agents capture a Pokemon, another Pokemon is added to the world at a rando
 | 22 | 293  | 248  | 
 | 23 | 586  | 619  | 
 
-
-
-
-
-
-![alt text](https://d3m9l0v76dty0.cloudfront.net/system/photos/1613878/large/82a7b6ad0ac59537e5877dedd01d5c2b.jpg)
