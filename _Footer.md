@@ -5,10 +5,11 @@ Agents want to catch as many Pokemon as possible and of course they prefer the r
 Each agent earns points by capturing a Pokemon, if he captured a higher value Pokemon then his points also cost more. When the agents start the game they are slow but when they start catching Pokemon and their points go up it excites them and they become faster.
 
 
-| Scenario  | Moves |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Scenario  | Moves | Grade |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | 
+| Content Cell  | Content Cell  | Content Cell  |
+
 
 
 
