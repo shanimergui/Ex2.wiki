@@ -2,7 +2,6 @@
 
 ![alt text](https://d3m9l0v76dty0.cloudfront.net/system/photos/1613878/large/82a7b6ad0ac59537e5877dedd01d5c2b.jpg)
 
-![alt text](https://www.pngitem.com/pimgs/m/117-1172768_pokemon-hd-png-download.png)
 
 ## 1) Resume
 
